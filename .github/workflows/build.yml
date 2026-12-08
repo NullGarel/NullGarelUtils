@@ -1,0 +1,23 @@
+# VIBE CODED DSICLAIMER - CLAUDE GENERATED AS OF 26-12-08 @ 21:40 UTC
+name: build
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet build src/NullGarel.Util -c Release
+      - run: dotnet pack src/NullGarel.Util -c Release --no-build -o out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NullGarel.Util
+          path: |
+            src/NullGarel.Util/bin/Release/net8.0/NullGarel.Util.dll
+            src/NullGarel.Util/bin/Release/net8.0/NullGarel.Util.xml
+            out/*.nupkg

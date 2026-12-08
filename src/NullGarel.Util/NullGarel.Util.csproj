@@ -1,0 +1,30 @@
+<!-- VIBE CODED DSICLAIMER - CLAUDE GENERATED AS OF 26-12-08 @ 21:40 UTC -->
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>NullGarel.Util</AssemblyName>
+    <RootNamespace>NullGarel.Util</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+
+    <!-- Ship XML docs next to the dll so IntelliSense works for dll consumers -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CS1574;CS1572;CS1573;CS1587</NoWarn>
+
+    <!-- NuGet / package metadata (also usable via 'dotnet pack') -->
+    <PackageId>NullGarel.Util</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Godot 4 C# utility library: component system, state machine, DictPack, save IO, logger and more.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MessagePack" Version="3.1.3" />
+    <PackageReference Include="MessagePackGodot" Version="1.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
