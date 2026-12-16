@@ -6,3 +6,7 @@ All of these are for Godot Mono, C#.
 ## How to use
 
 - clone it as a submodule so it matches `res://addons/NullGarelUtils`
+
+```bash
+git submodule add https://github.com/NullGarel/NullGarelUtils addons/NullGarelUtils
+```
