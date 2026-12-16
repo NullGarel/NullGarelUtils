@@ -9,4 +9,6 @@ All of these are for Godot Mono, C#.
 
 ```bash
 git submodule add https://github.com/NullGarel/NullGarelUtils addons/NullGarelUtils
+
+git submodule update --recursive --remote
 ```
